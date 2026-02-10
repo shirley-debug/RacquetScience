@@ -1,0 +1,17 @@
+{
+  "sessions": [
+    {
+      "id": "2024-01-15_Outdoor_Crosscourt_SideView",
+      "name": "2024-01-15 - Outdoor Crosscourt (Side View)",
+      "folder": "sessions/2024-01-15_Outdoor_Crosscourt_SideView",
+      "video": "Tennis Shot Side-View and Top-View Data Set for Player Analysis in Tennis/Outdoor Field/Cross-court Shot/Side-View/merged_sideview.mp4"
+    },
+    {
+      "id": "2024-01-19_Outdoor_Crosscourt_TopView",
+      "name": "2024-01-19 - Outdoor Crosscourt (Top View)",
+      "folder": "sessions/2024-01-19_Outdoor_Crosscourt_TopView",
+      "video": "Tennis Shot Side-View and Top-View Data Set for Player Analysis in Tennis/Outdoor Field/Cross-court Shot/Top-View/merged_topview.mp4"
+    }
+  ],
+  "defaultSession": "2024-01-15_Outdoor_Crosscourt_SideView"
+}

@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+venv/
+.venv/
+env/
+
+# Large video dataset (314 MP4s – use Git LFS or host elsewhere if you need it in the repo)
+Tennis Shot Side-View and Top-View Data Set for Player Analysis in Tennis/
